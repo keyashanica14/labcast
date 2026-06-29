@@ -1,0 +1,6 @@
+{
+  "name": "LabCast",
+  "description": "LabCast is a lightweight classroom screen-sharing platform that allows teachers to easily stream their screen to students using a unique room code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
